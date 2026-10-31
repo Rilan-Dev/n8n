@@ -48,6 +48,8 @@ from langsmith_usage import fetch_calls, totals
 from live import enabled as live_enabled
 from run_instance_ai import decide
 
+import utils.transport
+import utils.session
 KINDS = ('feature', 'regression', 'visual')
 LIB = HERE.parent / 'scenarios'
 ID = re.compile(r'^[a-z0-9][a-z0-9-]{0,60}$')
